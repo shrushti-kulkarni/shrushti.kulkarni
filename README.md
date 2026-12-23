@@ -28,7 +28,6 @@ I'm interested in Data Analytics, Python, SQL and Machine Learning. I enjoy lear
 | Data Analysis | ![Pandas](https://img.shields.io/badge/Pandas-D6C4F4?style=for-the-badge) ![NumPy](https://img.shields.io/badge/NumPy-D6C4F4?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-D6C4F4?style=for-the-badge) |
 | Machine Learning | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-D6C4F4?style=for-the-badge) ![Classification](https://img.shields.io/badge/Classification-D6C4F4?style=for-the-badge) |
 | Database | ![MySQL](https://img.shields.io/badge/MySQL-D6C4F4?style=for-the-badge) |
-| Web Development | ![HTML](https://img.shields.io/badge/HTML-D6C4F4?style=for-the-badge) ![CSS](https://img.shields.io/badge/CSS-D6C4F4?style=for-the-badge) ![JavaScript Basics](https://img.shields.io/badge/JavaScript_Basics-D6C4F4?style=for-the-badge) |
 | Tools | ![Google Colab](https://img.shields.io/badge/Google_Colab-D6C4F4?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-D6C4F4?style=for-the-badge) ![VS Code](https://img.shields.io/badge/VS_Code-D6C4F4?style=for-the-badge) |
 | Electronics | ![Arduino](https://img.shields.io/badge/Arduino-D6C4F4?style=for-the-badge) ![ESP32](https://img.shields.io/badge/ESP32-D6C4F4?style=for-the-badge) ![8051](https://img.shields.io/badge/8051-D6C4F4?style=for-the-badge) |
 
