@@ -2,7 +2,7 @@
 
 <img src="./header.svg" width="100%" alt="Shrushti Kulkarni, Electronics &amp; Telecommunication Engineering Graduate and Aspiring Data Analyst"/>
 
-**Welcome to my GitHub profile!**
+##Welcome to my GitHub profile!
 
 </div>
 
